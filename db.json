@@ -1,0 +1,22 @@
+{
+    "etudiants": [
+        {
+            "id": "1",
+            "nom": "Tshibassu",
+            "prenom": "Neil",
+            "filiere": "Design"
+        },
+        {
+            "id": "2",
+            "nom": "Kashala",
+            "prenom": "Jean",
+            "filiere": "Informatique"
+        },
+        {
+            "id": "3",
+            "nom": "Mbuyi",
+            "prenom": "Alice",
+            "filiere": "Marketing"
+        }
+    ]
+}
